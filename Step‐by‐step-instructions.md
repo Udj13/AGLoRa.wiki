@@ -62,32 +62,34 @@ Other ways: [Powering Alternatives for Arduino Boards](https://docs.arduino.cc/l
 # Setup and uploading Sketch
 
 
-1. Download and run Arduino IDE: https://www.arduino.cc/en/software
+#### 1. Download and run Arduino IDE: https://www.arduino.cc/en/software
 
-2. Copy and past sketch [AGLoRa-tracker.ino](https://github.com/Udj13/AGLoRa/blob/main/AGLoRa-tracker.ino)
+#### 2. Copy and past sketch [AGLoRa-tracker.ino](https://github.com/Udj13/AGLoRa/blob/main/AGLoRa-tracker.ino)
 
-3. Open "Library manager" in Arduino IDE. Find and install libraries:
+#### 3. Open "Library manager" in Arduino IDE. Find and install libraries:
 
 > 1. TinyGPSPlus by Mikal Hart
 > 2. EByte LoRaE220 Series by Renzo Mischianti
 
 ![image](https://github.com/Udj13/AGLoRa/assets/54446451/fcf2460c-1133-43c3-92a2-73cd46c02cd7)
 
-4. Disconnect BLE module if it connected. Plugin your arduino board to PC, select "board" and "processor" in Arduino IDE
+#### 4. Disconnect BLE module if it connected. Plugin your arduino board to PC, select "board" and "processor" in Arduino IDE
 
 ![image](https://github.com/Udj13/AGLoRa/assets/54446451/17b707de-e9b9-49d1-b47a-0950b43c2561)
 
-5. Set tracker's name in section "NAME" before uploading sketch. 
+### 5. Set tracker's name in section "NAME" before uploading sketch. 
 
 `const char NAME[NAME_LENGTH] = "Rick";`
 
 <img width="328" alt="Screenshot 2024-01-15 at 13 22 44" src="https://github.com/Udj13/AGLoRa/assets/54446451/bb32d9e3-2807-4a46-a828-a99e49b4e2d4">
 
-6. Upload the sketch by clicking on the "Upload" button
+Note that value “NAME LENGTH” must be same for all your devices.
+
+#### 6. Upload the sketch by clicking on the "Upload" button
 
 <img width="440" alt="Screenshot 2024-01-15 at 13 23 48" src="https://github.com/Udj13/AGLoRa/assets/54446451/e8cbd7f0-4f2a-45da-afb1-a08219f7c691">
 
-7. Disconnect board from PC and connect BLE module.
+#### 7. Disconnect board from PC and connect BLE module.
 
 
 # App
