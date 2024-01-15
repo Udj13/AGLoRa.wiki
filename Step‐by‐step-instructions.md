@@ -107,3 +107,30 @@ Disconnect board from PC and connect BLE module.
 
 
 # App
+
+#### 1. Install app
+
+AGLoRa client is an open source app - https://github.com/Udj13/AGLoRa-client-flutter
+
+Android: download and install last version from [releases](https://github.com/Udj13/AGLoRa-client-flutter/releases)
+
+iOs: install from [AppStore](https://apps.apple.com/ru/app/aglora/id1600250635)
+
+
+#### 2. Enable trackers 
+
+Turn on at least two AGLoRa devices (the one you use must have a BLE module)
+
+
+#### 3. Start mobile app
+
+Start app than find and connect to your AGLoRa device
+
+![image](https://github.com/Udj13/AGLoRa/assets/54446451/9dd22f64-61a3-4061-ae40-487ef0046887)
+
+
+#### 4. Receiving data
+
+When the first data from other trackers received you'll see it.
+
+![image](https://github.com/Udj13/AGLoRa/assets/54446451/58bcce28-8c98-4cea-971a-a03b137a24da)
