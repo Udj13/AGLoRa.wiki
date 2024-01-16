@@ -3,6 +3,8 @@ You can enable DEBUG MODE if you need.
 Find and set `#define DEBUG_MODE true`, then rebuild and upload sketch.
 Don't forget to unplug the BLE before connecting the Arduino to the computer.
 
+After uploading open "Serial Monitor" in Arduino IDE (menu Tools - Serial Monitor)
+
 Additionally you can enable debugging of modules:
 
 `#define DEBUG_BLE true  // bluetooth low energy
