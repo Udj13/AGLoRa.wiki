@@ -1,1 +1,13 @@
-How to text and debug device
+You can enable DEBUG MODE if you need.
+
+Find and set `#define DEBUG_MODE true`, then rebuild and upload sketch.
+Don't forget to unplug the BLE before connecting the Arduino to the computer.
+
+Additionally you can enable debugging of modules:
+
+`#define DEBUG_BLE true  // bluetooth low energy
+#define DEBUG_GPS true  // print GPS logs
+#define DEBUG_LORA true  // print GPS logs
+#define DEBUG_MEMORY true  // print GPS logs
+#define DEBUG_AGLORA true  // print GPS logs`
+
