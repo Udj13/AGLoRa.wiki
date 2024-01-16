@@ -67,7 +67,6 @@ TX (Pin 1)	——>		RX
 GND		——>		GND
 ```
 
-
 # Power
 
 The most common and easiest way is by using its onboard USB connector.
@@ -122,6 +121,12 @@ Upload the sketch by clicking on the "Upload" button
 #### 7. Connect BLE
 
 Disconnect board from PC and connect BLE module.
+
+# Hardware tests
+
+Instead of the main sketch, you can Upload test ones for check connection.
+
+https://github.com/Udj13/AGLoRa/wiki/Hardware-tests
 
 
 # App
