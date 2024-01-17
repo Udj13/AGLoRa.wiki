@@ -2,6 +2,8 @@ To add your own sensor, find the section "Settings LEVEL 2"
 
 First, add data to LoRa data package `struct DATA`. 
 
+# struct DATA
+
 This is the structure of the LoRa data package. If you want to send additional data between AGLoRa trackers
 you should add it to this section. Note that all software version must be the same for all trackers.
 
@@ -33,7 +35,9 @@ struct DATA {
 };
 ```
 
-First, edit function `sendToPhone`. This function sends data to the app via BLE.
+# function sendToPhone
+
+Second, edit function `sendToPhone`. This function sends data to the app via BLE.
 
 Data packets are sent using OsmAnd-like protocol: `id=name&lat={0}&lon={1}&timestamp={2}&speed={3}&altitude={4}`
 
