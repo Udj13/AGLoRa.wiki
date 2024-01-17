@@ -15,16 +15,17 @@ For more information please read: https://docs.arduino.cc/learn/programming/memo
 
 # SRAM settings
 
-#define SRAM_STORAGE_SIZE 15    // DATA array size
-// not used if USE_EEPROM_MEMORY true, may be zero in this case
-// NOTE: Don't use all free memory! It's may broke BLE output. 
-// You should hold free memory for return String from "sendToPhone"
+`#define SRAM_STORAGE_SIZE 15    // DATA array size`
+
+Not used if USE_EEPROM_MEMORY true, may be zero in this case
+NOTE: Don't use all free memory! It's may broke BLE output. 
+You should hold free memory for return String from "sendToPhone"
 
 # EEPROM settings
 
-// ============ EEPROM STORAGE ==============
-// EEPROM (non-volatile) memory
-// not used if define USE_EEPROM_MEMORY false
-#define EEPROM_BEGIN_ADDRESS 0  //bytes
-// reserve for storing settings
-// not used if USE_EEPROM_MEMORY false
+EEPROM (non-volatile) memory not used if define `USE_EEPROM_MEMORY false`
+reserve for storing settings
+
+`#define EEPROM_BEGIN_ADDRESS 0  //bytes`
+
+Reserve part of the memory for other uses, not used if `USE_EEPROM_MEMORY false`
