@@ -17,7 +17,5 @@ Additionally you can enable debugging of modules:
 
 `#define DEBUG_AGLORA true  // print GPS logs`
 
-
-<img width="793" alt="Снимок экрана 2024-01-17 в 13 47 00" src="https://github.com/Udj13/AGLoRa/assets/54446451/e299f331-94f4-4026-8dde-3ec30f5cdcd9">
-
+<img width="792" alt="Снимок экрана 2024-01-17 в 13 48 48" src="https://github.com/Udj13/AGLoRa/assets/54446451/677be986-5ef1-414f-91c6-27805388e509">
 
