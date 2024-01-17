@@ -1,0 +1,7 @@
+# Strengths
+
+# Weaknesses
+
+# Opportunities
+
+# Threats
