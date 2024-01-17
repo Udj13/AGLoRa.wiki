@@ -17,9 +17,18 @@ For more information please read: https://docs.arduino.cc/learn/programming/memo
 
 `#define SRAM_STORAGE_SIZE 15    // DATA array size`
 
-Not used if USE_EEPROM_MEMORY true, may be zero in this case
+Not used if USE_EEPROM_MEMORY true, may be zero in this case.
 NOTE: Don't use all free memory! It's may broke BLE output. 
 You should hold free memory for return String from "sendToPhone"
+
+Free memory size you can be seen in the build information.
+
+
+
+If you enable debug mode, you can see the memory status in the Serial Monitor.
+
+<img width="666" alt="Снимок экрана 2024-01-17 в 13 57 30" src="https://github.com/Udj13/AGLoRa/assets/54446451/d0368f00-b285-41ce-81e3-877a2cda468d">
+
 
 # EEPROM settings
 
