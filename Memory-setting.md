@@ -21,8 +21,9 @@ Not used if USE_EEPROM_MEMORY true, may be zero in this case.
 NOTE: Don't use all free memory! It's may broke BLE output. 
 You should hold free memory for return String from "sendToPhone"
 
-Free memory size you can be seen in the build information.
+Free memory size you can see in the build information.
 
+<img width="882" alt="Screenshot 2024-01-17 at 14 34 45" src="https://github.com/Udj13/AGLoRa/assets/54446451/63e1ae48-c454-4623-857d-d6f7c3b34383">
 
 
 If you enable debug mode, you can see the memory status in the Serial Monitor.
@@ -38,3 +39,7 @@ reserve for storing settings
 `#define EEPROM_BEGIN_ADDRESS 0  //bytes`
 
 Reserve part of the memory for other uses, not used if `USE_EEPROM_MEMORY false`
+
+If you enable debug mode, you can see the memory status in the Serial Monitor.
+
+<img width="984" alt="Screenshot 2024-01-17 at 14 42 57" src="https://github.com/Udj13/AGLoRa/assets/54446451/18dfc623-3098-4380-a787-a8ef066039d3">
