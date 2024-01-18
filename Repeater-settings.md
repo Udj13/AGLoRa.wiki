@@ -1,3 +1,12 @@
+# Description
+
+Why do you need a repeater? For example, to increase the coverage radius between devices.
+
+![Repeater Diagram](https://github.com/Udj13/AGLoRa/assets/54446451/5a1eb1ad-9e80-458e-b6e3-e244f03bc69d)
+
+
+# Settings
+
 How to configure AGLoRa tracker as repeater?
 
 Set I_WANT_TO_SEND_MY_LOCATION as false, MESH_MODE as true, and TTL value is greater than zero.
