@@ -23,3 +23,8 @@ Don't connect the GPS in this case.
 #define TTL 3  // Data packet lifetime (for transfer between devices)
 ```
 
+If you turn off the BLE, you can use more memory to store waypoints:
+
+```
+#define USE_BLE false  // use BLE output
+```
