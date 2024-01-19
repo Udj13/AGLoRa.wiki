@@ -17,3 +17,4 @@ Set "Protocol out" and "Baudrate" parameters in PRT(Ports).
 
 ![u-blox-protocol](https://github.com/Udj13/AGLoRa/assets/54446451/4c5ee567-6236-4fa1-a47a-888bb91e0d8f)
 
+Then, click the "Send" button at the bottom of the window to send new settings to the module.
