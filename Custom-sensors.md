@@ -114,3 +114,9 @@ BLE output example, if `int parameterValue = 777`:
 
 `AGLoRa-point&ver=2.1&name=Rover&lat=-33.9468605&lon=151.1425741&timestamp=2024-01-17T13:21:04Z&sat=4&hdop=78&batt=100&parameterName=777`
 
+# function updateSensors()
+
+Find and upgrade `void AGLORA::updateSensors(DATA *loraDataPacket)` 
+This function fills the data packet with sensor values.
+
+Template: `loraDataPacket->battery = 100;`
