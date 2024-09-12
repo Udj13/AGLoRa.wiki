@@ -102,6 +102,9 @@ Disconnect BLE module if it connected. Plugin your arduino board to PC, select "
 
 Disconnecting BLE is very important, because BLE is connected to the RX and TX pins that are used for board programming.
 
+*If you are familiar with PlatformIO I highly recommend using it and the full project https://github.com/Udj13/AGLoRa-full! 
+This way you will have the latest version of the code!*
+
 #### 5. Set tracker's name
 
 Set tracker's name in section "NAME" before uploading sketch. 
