@@ -160,3 +160,10 @@ Start app than find and connect to your AGLoRa device
 When the first data from other trackers received you'll see it.
 
 ![image](https://github.com/Udj13/AGLoRa/assets/54446451/58bcce28-8c98-4cea-971a-a03b137a24da)
+
+
+# Desktop tests
+
+BLE to COM convertor for tests - https://github.com/magdel/ble2com
+
+Aglora Emulator - https://github.com/magdel/agloraemulator
