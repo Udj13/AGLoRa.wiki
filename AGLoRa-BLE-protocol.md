@@ -101,3 +101,22 @@ Note that for the non-standard parameter **sat**, there is no short version, so 
 And we abandoned version control, assuming that if the user has reached this stage, they are experienced enough to figure out the correct version of the protocol.
 
 However, once again, this optimization currently works only in LoRa RADAR app. Debug your trackers using the full protocol version with the AGLoRA client app (https://github.com/Udj13/AGLoRa-client-flutter).
+
+
+***
+
+This is how predefined parameters are recognized in the LoRa RADAR app:
+
+```
+    // Full and short versions of packet
+    final String deviceID = data["name"] ?? "unknown";
+    final int? deviceBattery = data["dev_bat"] ?? data["db"]; // self-battery
+    final double latitude = data["lat"] ?? data["a"] ?? 0.0;
+    final double longitude = data["lon"] ?? data["o"] ?? 0.0;
+    final int speed = data["speed"] ?? data["s"] ?? 0;
+    final int course = data["course"] ?? data["c"] ?? 0;
+    final int height = data["height"] ?? data["h"] ?? 0;
+    final int battery = data["battery"] ?? data["b"] ?? 0;
+    final DateTime dateTime = data["timestamp"] ?? data["t"] ?? DateTime.now();
+    final int status = data["status"] ?? data["u"] ?? 0;
+```
