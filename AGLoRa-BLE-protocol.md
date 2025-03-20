@@ -86,7 +86,9 @@ battery = **b**
 
 status = **u**
 
-Thus, the example above, if space-saving is needed, would look like this:
+Thus, these variables are reserved and should not be used for other purposes.
+
+And, the example above, if space-saving is needed, would look like this:
 
 **AGLoRa-point**&**ver**=2.1&**name**=Rover&**lat**=-33.9468605&**lon**=151.1425741&**timestamp**=2024-01-17T13:21:04Z&**sat**=4&**height**=78&**batt**=100
 
