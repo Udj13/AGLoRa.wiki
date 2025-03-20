@@ -110,7 +110,7 @@ This is how predefined parameters are recognized in the LoRa RADAR app:
 ```
     // Full and short versions of packet
     final String deviceID = data["name"] ?? "unknown";
-    final int? deviceBattery = data["dev_bat"] ?? data["db"]; // self-battery
+    final int? deviceBattery = data["dev_bat"] ?? data["db"]; // battery of a bluetooth connected device in %
     final double latitude = data["lat"] ?? data["a"] ?? 0.0;
     final double longitude = data["lon"] ?? data["o"] ?? 0.0;
     final int speed = data["speed"] ?? data["s"] ?? 0;
