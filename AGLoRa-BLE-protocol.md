@@ -42,13 +42,15 @@ For the more advanced Lora RADAR app (https://github.com/Udj13/AGLoRa/wiki/Lora-
 
 **dev_bat** (int): The battery percentage of the device currently connected to the phone (your tracker). Sent in all packets to update the current battery status. Note that this can be skipped and sent in one of the subsequent packets if necessary.
 
-**speed** (int): Speed obtained from the remote tracker.
+**speed** (unsigned char): Speed obtained from the remote tracker.
 
-**course** (int): Direction in degrees of the remote tracker.
+**course** (unsigned int): Direction in degrees of the remote tracker.
 
-**height** (double): Altitude of the remote tracker.
+**height** (unsigned int): Altitude of the remote tracker.
 
-**battery** (int): Battery level of the remote tracker.
+**battery** (unsigned char): Battery level of the remote tracker.
+
+**status** (unsigned char): Binary status set (SOS, panic button, fault indication). Reserved for future use.
 
 ***
 
@@ -68,11 +70,11 @@ dev_bat = **db**
 
 name = **n**
 
-lat = **la**
+lat = **a**
 
-lon = **lo**
+lon = **o**
 
-timestamp = **ts**
+timestamp = **t**
 
 speed = **s**
 
@@ -82,12 +84,14 @@ height = **h**
 
 battery = **b**
 
+status = **u**
+
 Thus, the example above, if space-saving is needed, would look like this:
 
 **AGLoRa-point**&**ver**=2.1&**name**=Rover&**lat**=-33.9468605&**lon**=151.1425741&**timestamp**=2024-01-17T13:21:04Z&**sat**=4&**height**=78&**batt**=100
 
 
-**AGLoRaP**&**n**=Rover&**la**=-33.9468605&**lo**=151.1425741&**ts**=2024-01-17T13:21:04Z&**sat**=4&**h**=78&**b**=100
+**AGLoRaP**&**n**=Rover&**a**=-33.9468605&**o**=151.1425741&**t**=2024-01-17T13:21:04Z&**sat**=4&**h**=78&**b**=100
 
 
 Note that for the non-standard parameter **sat**, there is no short version, so it remains unchanged.
