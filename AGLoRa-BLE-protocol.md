@@ -54,7 +54,7 @@ For the more advanced Lora RADAR app (https://github.com/Udj13/AGLoRa/wiki/Lora-
 
 ***
 
-To save memory on Arduino, the LoRa RADAR app supports shortened versions of parameter names. You can use them if you want to speed up data transmission and save memory.
+To save memory on Arduino, the LoRa RADAR app (https://github.com/Udj13/AGLoRa/wiki/Lora-Radar-app) supports shortened versions of parameter names. You can use them if you want to speed up data transmission and save memory.
 
 Here is the parameter mapping table:
 
