@@ -7,4 +7,4 @@ Seamless Bluetooth connectivity and automatic device recognition.
 Offline functionality with vector maps cached for use in areas without cellular service or internet. Maps are cached at any zoom level when opened, thanks to their vector format.
 Track and display movement history.
 
-[AGLoRa client LORA RADAR v1.0.0 – click to download lora-radar.apk](https://gps-free.net/files/lora-radar.apk)
+[AGLoRa client LORA RADAR v1.0.1 – click to download lora-radar.apk](https://gps-free.net/files/lora-radar.apk)
