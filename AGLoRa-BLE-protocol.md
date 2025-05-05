@@ -46,7 +46,7 @@ For the more advanced Lora RADAR app (https://github.com/Udj13/AGLoRa/wiki/Lora-
 
 **course** (unsigned int): Direction in degrees of the remote tracker.
 
-**height** (int): Altitude of the remote tracker.
+**alt** or **height** (int): Altitude of the remote tracker.
 
 **battery** (unsigned char): Battery level of the remote tracker.
 
@@ -81,6 +81,8 @@ speed = **s**
 course = **c**
 
 height = **h**
+
+alt = **h**
 
 battery = **b**
 
