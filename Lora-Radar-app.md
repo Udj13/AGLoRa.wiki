@@ -9,7 +9,7 @@ Track and display movement history.
 
 Beta testing:
 
-[AGLoRa client LORA RADAR v1.0.5 (upd. 2025-07-22) – click to download lora-radar.apk](https://gps-free.net/files/lora-radar.apk)
+[AGLoRa client LORA RADAR v1.0.6 (upd. 2025-07-23) – click to download lora-radar.apk](https://gps-free.net/files/lora-radar.apk)
 
 iOS: https://testflight.apple.com/join/jYpBnvm4
 
